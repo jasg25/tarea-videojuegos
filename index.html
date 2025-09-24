@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Saldivar - Videojuegos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(45deg, #667eea, #764ba2, #f093fb, #f5576c);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            color: white;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .info-card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .info-card h2 {
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .student-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .description {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            line-height: 1.8;
+        }
+        
+        .description h2 {
+            color: #ffd700;
+            margin-bottom: 20px;
+            font-size: 2em;
+            text-align: center;
+        }
+        
+        .gaming-facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .fact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .fact-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .emoji {
+            font-size: 2em;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        @media (max-width: 768px) {
+            .student-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .gaming-facts {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎮 Mundo de los Videojuegos</h1>
+            <p style="font-size: 1.2em; margin-top: 20px;">Explorando el universo digital interactivo</p>
+        </div>
+        
+        <div class="student-info">
+            <div class="info-card">
+                <h2>👨‍🎓 Información del Estudiante</h2>
+                <p><strong>Nombre:</strong> Juan Saldivar</p>
+                <p><strong>Matrícula:</strong> 2-11-1154</p>
+                <p><strong>Materia:</strong> Programación de Videojuegos</p>
+            </div>
+            
+            <div class="info-card">
+                <h2>🎯 Objetivos Académicos</h2>
+                <p>Desarrollar habilidades en programación y diseño de videojuegos</p>
+                <p>Comprender los fundamentos de la industria del gaming</p>
+                <p>Crear experiencias interactivas innovadoras</p>
+            </div>
+        </div>
+        
+        <div class="description">
+            <h2>🕹️ ¿Qué son los Videojuegos?</h2>
+            <p>
+                Los videojuegos representan una de las formas de entretenimiento más innovadoras y dinámicas de nuestra era digital. 
+                Son programas informáticos interactivos que combinan arte, tecnología, narrativa y jugabilidad para crear experiencias 
+                únicas e inmersivas.
+            </p>
+            <br>
+            <p>
+                Más que simples juegos, los videojuegos son medios de expresión artística que permiten a los jugadores explorar mundos 
+                virtuales, resolver problemas complejos, vivir aventuras épicas y conectar con personas de todo el mundo. Desde los 
+                primeros juegos arcade hasta las sofisticadas producciones actuales con realidad virtual, los videojuegos han 
+                revolucionado la forma en que interactuamos con la tecnología y el entretenimiento.
+            </p>
+            <br>
+            <p>
+                En el contexto educativo, los videojuegos también se han convertido en herramientas poderosas para el aprendizaje, 
+                fomentando habilidades como la resolución de problemas, el pensamiento estratégico, la creatividad y el trabajo en equipo.
+            </p>
+        </div>
+        
+        <div class="gaming-facts">
+            <div class="fact-card">
+                <span class="emoji">🌍</span>
+                <h3>Alcance Global</h3>
+                <p>Más de 3 mil millones de personas juegan videojuegos en todo el mundo</p>
+            </div>
+            
+            <div class="fact-card">
+                <span class="emoji">💰</span>
+                <h3>Industria Millonaria</h3>
+                <p>La industria de los videojuegos genera más ingresos que el cine y la música juntos</p>
+            </div>
+            
+            <div class="fact-card">
+                <span class="emoji">🎨</span>
+                <h3>Arte Interactivo</h3>
+                <p>Combinan programación, diseño gráfico, música y narrativa en una experiencia única</p>
+            </div>
+            
+            <div class="fact-card">
+                <span class="emoji">🧠</span>
+                <h3>Desarrollo Cognitivo</h3>
+                <p>Mejoran habilidades como la coordinación, memoria, concentración y toma de decisiones</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
